@@ -1,0 +1,6 @@
+{
+  "name": "Nest.js RabbitMQ Telegram Microservices",
+  "description": "A microservice architecture featuring Producer/Consumer services with RabbitMQ, idempotent processing, and Telegram Bot integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
